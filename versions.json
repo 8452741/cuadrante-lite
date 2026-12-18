@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "app": "com.cuadrante.personal.lite",
+  "releases": {
+    "android": {
+      "version": "2.4.9",
+      "versionCode": 20409,
+      "notes": "Catálogo inicial: todavía no hay APK publicado en este repositorio."
+    }
+  }
+}

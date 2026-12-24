@@ -3,9 +3,9 @@
   "app": "com.cuadrante.personal.lite",
   "releases": {
     "android": {
-      "version": "2.4.14",
-      "versionCode": 20414,
-      "sha256": "bc9ac22aaaaff0da834f580a275621aea30f4a888640bff6d259de5816898429",
+      "version": "2.4.15",
+      "versionCode": 20415,
+      "sha256": "cac37ce934438ecc70afc34d9539a4da88b594b3b95bb7f337195f2dfd985037",
       "notes": "Actualización oficial de Cuadrante Lite."
     }
   }
